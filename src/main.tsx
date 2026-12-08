@@ -47,7 +47,7 @@ createRoot(document.getElementById("root")!).render(
           <Route
             path="/cadastro-vendedor"
             element={
-              <ProtectedRoute allowedRoles={["ROLE_VENDEDOR"]}>
+              <ProtectedRoute>
                 <RegisterSeller />
               </ProtectedRoute>
             }
